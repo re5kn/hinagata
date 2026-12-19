@@ -1,0 +1,9 @@
+# 合否を決めるファイルは所有者のレビューを必須にする。
+# ブランチ保護で "Require review from Code Owners" を有効にしないと効かない。
+/.github/            @re5kn
+/.claude/            @re5kn
+/scripts/check.sh    @re5kn
+/tests/acceptance/   @re5kn
+/pyproject.toml      @re5kn
+/CLAUDE.md           @re5kn
+/REVIEW.md           @re5kn
